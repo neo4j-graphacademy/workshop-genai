@@ -84,7 +84,7 @@ class TestEnvironment(unittest.TestCase):
         # validate the chat completions route at setup too, not just embeddings.
         try:
             llm.chat.completions.create(
-                model="gpt-5-nano",
+                model="gpt-5-luna",
                 messages=[{"role": "user", "content": "Say OK"}],
                 max_completion_tokens=5
             )
